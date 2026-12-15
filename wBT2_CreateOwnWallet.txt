@@ -1,0 +1,105 @@
+Experiment No. 2
+Create Your Own Wallet Using MetaMask for Cryptocurrency Transactions
+1. Aim
+To create and configure a personal cryptocurrency wallet using MetaMask and understand how to use it for sending and receiving cryptocurrencies.
+2. Objectives
+1. To understand the concept of cryptocurrency wallets.
+2. To install and configure MetaMask.
+3. To create a new Ethereum wallet.
+4. To understand Public Keys, Private Keys and Wallet Addresses.
+5. To study sending and receiving cryptocurrency using MetaMask.
+3. Software Requirements
+- Operating System: Windows 10/11
+- Web Browser: Google Chrome
+- Wallet Extension: MetaMask
+- Network: Ethereum Sepolia Test Network
+4. Theory
+A. What is a Cryptocurrency Wallet?
+
+A cryptocurrency wallet is a digital wallet used to store and manage the keys required to access cryptocurrencies. It allows users to send, receive and manage digital assets through blockchain networks.
+
+A cryptocurrency wallet does not directly store cryptocurrency. The cryptocurrency remains recorded on the blockchain, while the wallet manages the keys used to access it.
+
+B. What is MetaMask?
+
+MetaMask is a popular cryptocurrency wallet that allows users to interact with the Ethereum blockchain and decentralized applications (DApps).
+
+It is available as a browser extension and mobile application.
+
+C. Important Components of a MetaMask Wallet
+1. Wallet Address: A public address used to receive cryptocurrency.
+2. Public Key: A cryptographic key associated with the wallet that can be shared publicly.
+3. Private Key: A secret key used to authorize transactions.
+4. Secret Recovery Phrase: A set of 12 words used to recover the wallet.
+5. Password: Used to unlock the wallet on the current device.
+D. Types of Cryptocurrency Wallets
+1. Hot Wallet – Connected to the internet, such as MetaMask.
+2. Cold Wallet – Stores keys offline, such as hardware wallets.
+5. Procedure
+Step 1: Install MetaMask
+1. Open Google Chrome.
+2. Visit the official website: https://metamask.io/
+3. Click on Download.
+4. Select Google Chrome.
+5. Click on Add to Chrome.
+6. Click on Add Extension.
+7. Open the MetaMask extension.
+Step 2: Create a New Wallet
+1. Open MetaMask.
+2. Select the Create a New Wallet option.
+3. Read and accept the required terms.
+4. Create a strong password.
+5. Confirm your password.
+6. MetaMask will generate a Secret Recovery Phrase.
+7. Securely write down the recovery phrase and store it offline.
+8. Verify the recovery phrase when prompted.
+9. Complete the wallet creation process.
+Step 3: View Wallet Details
+1. Open the MetaMask wallet.
+2. Select the Ethereum network.
+3. Click on the account name to copy the wallet address.
+4. Observe the public wallet address.
+5. Understand the importance of the private key and recovery phrase.
+Step 4: Configure Test Network
+1. Open the MetaMask extension.
+2. Enable Show Test Networks if required.
+3. Select the Sepolia Test Network.
+4. Obtain free Sepolia test ETH from a supported faucet.
+5. Check the available ETH balance.
+Step 5: Receive Cryptocurrency
+1. Open MetaMask.
+2. Select the Receive option or copy your wallet address.
+3. Share the public wallet address with the sender.
+4. Wait for the transaction to be completed.
+5. Check the updated wallet balance.
+Step 6: Send Cryptocurrency
+1. Open MetaMask.
+2. Click on the Send option.
+3. Enter the receiver's wallet address.
+4. Enter the amount of ETH.
+5. Click on Next.
+6. Review the transaction details and gas fee.
+7. Click on Confirm.
+8. Wait for blockchain confirmation.
+9. Check the transaction history.
+8. Advantages of MetaMask
+1. Easy to install and use.
+2. Provides secure management of wallet keys.
+3. Supports sending and receiving cryptocurrencies.
+4. Allows interaction with decentralized applications.
+5. Supports Ethereum and compatible blockchain networks.
+6. Provides transaction history.
+9. Applications of MetaMask
+1. Cryptocurrency transactions.
+2. Decentralized Finance (DeFi).
+3. NFT buying and selling.
+4. Smart contract interaction.
+5. Accessing decentralized applications.
+6. Blockchain development and testing.
+10. Security Precautions
+1. Never share your Private Key or Secret Recovery Phrase.
+2. Use a strong wallet password.
+3. Download MetaMask only from its official website.
+4. Verify the receiver's wallet address before sending cryptocurrency.
+5. Never connect your wallet to suspicious websites.
+6. Use test networks for practical experiments.

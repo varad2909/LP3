@@ -1,0 +1,100 @@
+Experiment No. 1
+Installation of MetaMask and Study of Spending Ether per Transaction
+1. Aim
+To install and configure the MetaMask wallet and study the amount of Ether (ETH) spent as transaction fees while performing transactions on the Ethereum blockchain.
+2. Objectives
+1. To understand the MetaMask cryptocurrency wallet.
+2. To install and configure MetaMask.
+3. To create an Ethereum wallet.
+4. To perform Ether transactions.
+5. To understand and calculate gas fees for Ethereum transactions.
+3. Software Requirements
+- Operating System: Windows 10/11
+- Web Browser: Google Chrome
+- Extension: MetaMask
+- Network: Ethereum Sepolia Test Network
+
+4. Theory
+A. MetaMask
+MetaMask is a cryptocurrency wallet that allows users to interact with the Ethereum blockchain and decentralized applications (DApps).
+It is available as a browser extension and mobile application. It allows users to store, send and receive Ether and other supported tokens.
+
+Features of MetaMask:
+1. Create and manage Ethereum wallets.
+2. Send and receive Ether.
+3. Connect with decentralized applications.
+4. View transaction history.
+5. Manage digital assets.
+6. Support multiple blockchain networks.
+B. Ether (ETH)
+
+Ether is the native cryptocurrency of the Ethereum blockchain. It is used to transfer value, pay transaction fees and execute smart contracts.
+
+C. Gas Fee
+Gas fee is the transaction fee paid to the Ethereum network for processing a transaction.
+Every transaction requires computational resources, and users pay gas fees for these resources.
+Gas Fee Formula:
+Gas Fee = Gas Used × Gas Price
+Where:
+- Gas Used: Computational resources required for the transaction.
+- Gas Price: Cost per unit of gas.
+Unit of Gas Price:
+- 1 ETH = 1,000,000,000 Gwei
+- 1 Gwei = 0.000000001 ETH
+
+5. Procedure
+Part A: Installation of MetaMask
+
+1. Open Google Chrome browser.
+2. Visit the official MetaMask website: https://metamask.io/
+3. Click on the Download button.
+4. Select Google Chrome.
+5. Click on Add to Chrome.
+6. Click on Add Extension.
+7. Open the MetaMask extension.
+8. Select the Create a New Wallet option.
+9. Set a strong password.
+10. Securely save the Secret Recovery Phrase.
+11. Complete the wallet setup.
+
+Part B: Configure Ethereum Test Network
+1. Open the MetaMask extension.
+2. Go to Settings or the network selection menu.
+3. Enable the Show Test Networks option if required.
+4. Select the Sepolia Test Network.
+5. Copy the Ethereum wallet address.
+6. Obtain free Sepolia test ETH from a supported testnet faucet.
+
+Part C: Performing Ether Transaction
+1. Open MetaMask.
+2. Select the Sepolia Test Network.
+3. Click on the Send option.
+4. Enter the receiver's Ethereum wallet address.
+5. Enter the amount of ETH to transfer.
+6. Click on Next.
+7. Observe the estimated gas fee.
+8. Click on Confirm to complete the transaction.
+9. Wait for the transaction to be confirmed.
+10. Open the transaction details.
+11. Observe the amount of ETH spent as a transaction fee.
+12. Repeat the process for different transactions and record the gas fees.
+
+8. Factors Affecting Gas Fees
+1. Network Congestion: When more users perform transactions, gas prices may increase.
+2. Transaction Complexity: Complex transactions require more computational resources.
+3. Gas Limit: Maximum amount of gas allocated for a transaction.
+4. Gas Price: Amount paid per unit of gas.
+
+9. Advantages of MetaMask
+1. Easy to install and use.
+2. Supports Ethereum transactions.
+3. Provides wallet management.
+4. Allows interaction with decentralized applications.
+5. Supports multiple blockchain networks.
+
+10. Applications
+1. Sending and receiving cryptocurrencies.
+2. Decentralized Finance (DeFi).
+3. NFT transactions.
+4. Smart contract interaction.
+5. Blockchain application development.

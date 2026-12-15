@@ -1,0 +1,80 @@
+Experiment No. 4
+Write a Survey Report on Types of Blockchains and Their Real-Time Use Cases
+1. Aim
+To study different types of blockchain technology and understand their features and real-world applications.
+2. Theory
+Blockchain is a distributed and decentralized digital ledger used to store transactions securely. Data is stored in blocks, and each block is connected to the previous block using cryptographic hashes.
+
+Blockchain provides transparency, security, data integrity and decentralization. It eliminates the need for a central authority and allows multiple participants to share information securely.
+
+Blockchain technology is used in various sectors, such as banking, healthcare, education, government, supply chain and finance.
+3. Types of Blockchain
+
+1. Public Blockchain
+
+A public blockchain is an open network where anyone can join, view transactions and participate in the network. It is fully decentralized and provides transparency.
+
+Examples: Bitcoin, Ethereum.
+
+Applications:
+- Cryptocurrency transactions.
+- NFT marketplaces.
+- Decentralized Finance (DeFi).
+
+2. Private Blockchain
+
+A private blockchain is controlled by a single organization. Only authorized users can access and perform transactions on the network.
+
+Examples: Hyperledger Fabric, MultiChain.
+
+Applications:
+- Banking records.
+- Business management.
+- Supply chain management.
+
+3. Consortium Blockchain
+
+A consortium blockchain is managed by multiple organizations instead of a single organization. Only selected members can participate in the network.
+
+Examples: R3 Corda, Quorum.
+
+Applications:
+- Banking and financial services.
+- Healthcare data sharing.
+- Trade finance.
+
+4. Hybrid Blockchain
+
+A hybrid blockchain combines the features of public and private blockchains. It allows organizations to keep sensitive information private while making selected information publicly accessible.
+
+Applications:
+- Government records.
+- Real estate management.
+- Healthcare systems.
+
+6. Advantages
+1. Provides high security.
+2. Increases transparency.
+3. Reduces intermediaries.
+4. Improves data integrity.
+5. Provides decentralization.
+6. Makes transaction tracking easier.
+
+7. Disadvantages
+1. High energy consumption in some blockchain networks.
+2. Scalability issues.
+3. Complex implementation.
+4. Regulatory challenges.
+5. Transaction fees may be high.
+5. Real-Time Use Cases of Blockchain
+
+Sector	Real-Time Applications
+
+Banking	Secure  payments and money transfers
+Healthcare	Secure medical records
+Education	Verification of certificates
+Government	Digital identity and land records
+Supply Chain	Product tracking
+Real Estate	Property ownership records
+Finance	        Cryptocurrency transactions
+Energy	        Peer-to-peer energy trading
